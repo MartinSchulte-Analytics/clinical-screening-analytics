@@ -57,6 +57,8 @@ Hardikar, Samyogita; Mullholland, Bridget; Wallace, Raven; Chitiz, Louis; Macdon
 
 Original dataset: https://data.mendeley.com/datasets/4vstg35mnd/1. Consult the source's terms and documentation before using the data.
 
+The original dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The data were processed and aggregated for this analysis.
+
 ## Limitations
 
 This is an exploratory cross-sectional analysis, not a medical device or diagnostic model. ASRS is a screening measure, not a clinically confirmed diagnosis. Correlation does not establish causality or validate the heuristic weights of the earlier proof of concept. Predictive model evaluation (including ROC-AUC, sensitivity and specificity) is future work, not a result of this notebook.

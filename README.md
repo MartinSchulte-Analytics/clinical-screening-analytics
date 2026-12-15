@@ -13,6 +13,14 @@ An exploratory Python analysis of associations between adult ADHD screening scor
 | Unique participants | 563 |
 | Research questions | 5 |
 
+## Research Questions
+
+1. **Distribution:** How are adult ADHD screening scores (ASRS) distributed across the sample?
+2. **Depression:** How strongly are ASRS scores associated with depressive symptoms (QIDS and MADRS)?
+3. **Anxiety:** How strongly are ASRS scores associated with anxiety symptoms (OASIS)?
+4. **Functional Impairment:** Is there an association between ASRS scores and functional impairment (SDS)?
+5. **Comparative Analysis:** Which of the selected psychological measures exhibit the strongest associations with ASRS scores?
+
 ## Skills demonstrated
 
 - Python, pandas, Jupyter Notebook and Matplotlib
